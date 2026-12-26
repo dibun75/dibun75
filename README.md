@@ -10,6 +10,7 @@ I'm the builder behind [Norevo](https://norevo.io) in Norway. I work across the 
 
 **[See everything at norevo.io →](https://norevo.io)**
 
+<p>
 <img alt="Rust" src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" />
 <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
 <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
@@ -24,6 +25,7 @@ I'm the builder behind [Norevo](https://norevo.io) in Norway. I work across the 
 <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
 <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
 <img alt="MCP" src="https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" />
+</p>
 
 ---
 
@@ -36,13 +38,13 @@ I'm the builder behind [Norevo](https://norevo.io) in Norway. I work across the 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/dibun75/unworm"><img src="https://raw.githubusercontent.com/dibun75/unworm/HEAD/docs/demo.gif" alt="Terminal demo of Unworm on harmless fake worm files" height="220" /></a>
+<a href="https://github.com/dibun75/unworm"><img src="images/unworm.png" alt="Unworm listing known worm signs in harmless fake worm files" width="100%" /></a>
 <h3><a href="https://github.com/dibun75/unworm">Unworm</a></h3>
 <p><b>Hit by a package worm? Don't revoke your tokens first.</b> Unworm shows which credentials could have been taken, looks for traces of known worms, and guides you through a safe response.</p>
 <p><code>Rust</code> · <a href="https://unworm.dev">unworm.dev</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/dibun75/visor"><img src="https://raw.githubusercontent.com/dibun75/visor/HEAD/docs/assets/repo-map.svg" alt="Map of the files and imports in a repository" height="220" /></a>
+<a href="https://github.com/dibun75/visor"><img src="https://raw.githubusercontent.com/dibun75/visor/HEAD/docs/assets/repo-map.svg" alt="Map of the files and imports in a repository" width="100%" /></a>
 <h3><a href="https://github.com/dibun75/visor">V.I.S.O.R.</a></h3>
 <p><b>Give your coding agent a map of your repo.</b> It starts from the files that look relevant, with a reason for each pick, instead of searching blind. Runs on your machine and works with Claude Code, Codex, Cursor and other MCP clients.</p>
 <p><code>Python</code> <code>TypeScript</code> · <a href="https://pypi.org/project/visor-mcp/">PyPI</a></p>
@@ -50,13 +52,13 @@ I'm the builder behind [Norevo](https://norevo.io) in Norway. I work across the 
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/dibun75/threatsight"><img src="https://raw.githubusercontent.com/dibun75/threatsight/HEAD/docs/images/command-center.jpg" alt="ThreatSight command center showing a made-up organisation" height="220" /></a>
+<a href="https://github.com/dibun75/threatsight"><img src="images/threatsight.jpg" alt="ThreatSight command center showing a made-up organisation" width="100%" /></a>
 <h3><a href="https://github.com/dibun75/threatsight">ThreatSight</a></h3>
 <p><b>Test what your AI agent does, not what it says.</b> In the built-in scripted suite, all 8 attacks do harm without guardrails, and all 8 are blocked or held for approval with them.</p>
 <p><code>Python</code> <code>Next.js</code></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/dibun75/noresidue"><img src="https://raw.githubusercontent.com/dibun75/noresidue/HEAD/docs/demo.gif" alt="Terminal demo of noresidue fuzzing an image parser" height="220" /></a>
+<a href="https://github.com/dibun75/noresidue"><img src="images/noresidue.png" alt="noresidue dashboard while fuzzing an image parser" width="100%" /></a>
 <h3><a href="https://github.com/dibun75/noresidue">noresidue</a></h3>
 <p><b>Reset a virtual machine in microseconds, then check that nothing was left behind.</b> 6.79 µs for a one-page reset, measured on an M1, with a fuzzer built in.</p>
 <p><code>Rust</code> <code>C</code> · <a href="https://dibun75.github.io/noresidue/">Website</a></p>
@@ -68,16 +70,16 @@ I'm the builder behind [Norevo](https://norevo.io) in Norway. I work across the 
 
 | App | What it does | Get it |
 |---|---|---|
-| **[FitFjord](https://fitfjord.com)** | Plan gym sessions, log sets and track personal records | [App Store](https://apps.apple.com/app/id6772367814) · [Google Play](https://play.google.com/store/apps/details?id=com.mandalsoftware.fitfjord) |
-| **[Samveis](https://samveis.com)** | A live group map for riders, hikers and cyclists | [App Store](https://apps.apple.com/app/id6768281409) · [Google Play](https://play.google.com/store/apps/details?id=com.mandalsoftware.samveis) |
+| **[FitFjord](https://fitfjord.com)** | Plan gym sessions, log sets and track personal records | [App&nbsp;Store](https://apps.apple.com/app/id6772367814) · [Google&nbsp;Play](https://play.google.com/store/apps/details?id=com.mandalsoftware.fitfjord) |
+| **[Samveis](https://samveis.com)** | A live group map for riders, hikers and cyclists | [App&nbsp;Store](https://apps.apple.com/app/id6768281409) · [Google&nbsp;Play](https://play.google.com/store/apps/details?id=com.mandalsoftware.samveis) |
 
 ## Games
 
 | Game | What it is | Play it |
 |---|---|---|
-| **Fogline Rally** | A daily rally stage through fog, rain and darkness, with a co-driver reading pace notes | [Browser](https://fogline.oddbit.games) · [App Store](https://apps.apple.com/app/id6826381693) · [Google Play](https://play.google.com/store/apps/details?id=io.norevo.foglinerally) |
-| **Moatlings** | Raid toy castles, build your own and challenge friends | [Browser](https://moatlings.oddbit.games) · [App Store](https://apps.apple.com/app/id6826543140) · [Google Play](https://play.google.com/store/apps/details?id=io.norevo.moatlings) |
-| **Coldline Ops** | A first-person shooter with offline missions and optional online play | [App Store](https://apps.apple.com/no/app/coldline-ops-fps-shooter/id6833108068) · [Google Play](https://play.google.com/store/apps/details?id=io.norevo.coldlineops) |
+| **Fogline Rally** | A daily rally stage through fog, rain and darkness, with a co-driver reading pace notes | [Browser](https://fogline.oddbit.games) · [App&nbsp;Store](https://apps.apple.com/app/id6826381693) · [Google&nbsp;Play](https://play.google.com/store/apps/details?id=io.norevo.foglinerally) |
+| **Moatlings** | Raid toy castles, build your own and challenge friends | [Browser](https://moatlings.oddbit.games) · [App&nbsp;Store](https://apps.apple.com/app/id6826543140) · [Google&nbsp;Play](https://play.google.com/store/apps/details?id=io.norevo.moatlings) |
+| **Coldline Ops** | A first-person shooter with offline missions and optional online play | [App&nbsp;Store](https://apps.apple.com/no/app/coldline-ops-fps-shooter/id6833108068) · [Google&nbsp;Play](https://play.google.com/store/apps/details?id=io.norevo.coldlineops) |
 | **[Oddbit Games](https://oddbit.games)** | More small games for the browser | [Browser](https://oddbit.games) |
 
 ## Tech stack
