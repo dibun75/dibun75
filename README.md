@@ -54,7 +54,7 @@ I'm the builder behind [Norevo](https://norevo.io) in Norway. I work across the 
 <td width="50%" valign="top">
 <a href="https://github.com/dibun75/threatsight"><img src="images/threatsight.jpg" alt="ThreatSight command center showing a made-up organisation" width="100%" /></a>
 <h3><a href="https://github.com/dibun75/threatsight">ThreatSight</a></h3>
-<p><b>Test what your AI agent does, not what it says.</b> In the built-in scripted suite, all 8 attacks do harm without guardrails, and all 8 are blocked or held for approval with them.</p>
+<p><b>Security assurance for AI agents, from attack to proven fix.</b> It attacks agents through their real tools, judges what they did, tests guardrail fixes before a person approves them, and keeps tamper-evident evidence next to live threat intelligence. In the built-in scripted suite, guardrails block or hold all 8 attacks.</p>
 <p><code>Python</code> <code>Next.js</code></p>
 </td>
 <td width="50%" valign="top">
