@@ -2,6 +2,10 @@
 
 I build developer tools, security tools, mobile apps and games from Norway, under my company [Norevo](https://norevo.io).
 
+## Main product
+
+**[Twinlane](https://twinlane.dev)** runs macOS CI for GitHub Actions on your own Apple silicon, with a fresh virtual machine for each Xcode job. It is in early access.
+
 ## Open source
 
 | Project | What it does |
@@ -20,8 +24,23 @@ unworm inventory    # lists credential locations, never opens the files
 
 ## Apps and games
 
-- **[FitFjord](https://fitfjord.com)**: plan gym sessions, log sets and track personal records.
-- **[Samveis](https://samveis.com)**: a live group map for riders, hikers and cyclists.
-- **[Oddbit Games](https://oddbit.games)**: small browser and mobile games, including [Fogline Rally](https://fogline.oddbit.games) and [Moatlings](https://moatlings.oddbit.games).
+- **[FitFjord](https://fitfjord.com)**: plan gym sessions, log sets and track personal records. [App Store](https://apps.apple.com/app/id6772367814), [Google Play](https://play.google.com/store/apps/details?id=com.mandalsoftware.fitfjord)
+- **[Samveis](https://samveis.com)**: a live group map for riders, hikers and cyclists. [App Store](https://apps.apple.com/app/id6768281409), [Google Play](https://play.google.com/store/apps/details?id=com.mandalsoftware.samveis)
+- **[Fogline Rally](https://fogline.oddbit.games)**: a new rally stage every day, driven by pace notes. [App Store](https://apps.apple.com/app/id6826381693), [Google Play](https://play.google.com/store/apps/details?id=io.norevo.foglinerally)
+- **[Moatlings](https://moatlings.oddbit.games)**: raid toy castles, then build your own. [App Store](https://apps.apple.com/app/id6826543140), [Google Play](https://play.google.com/store/apps/details?id=io.norevo.moatlings)
+- **Coldline Ops**: a first-person shooter with offline missions and online play. [App Store](https://apps.apple.com/no/app/coldline-ops-fps-shooter/id6833108068), [Google Play](https://play.google.com/store/apps/details?id=io.norevo.coldlineops)
+- **[Oddbit Games](https://oddbit.games)**: my collection of small browser and mobile games.
+
+## Tech stack
+
+| Area | What I use |
+|---|---|
+| Languages | Rust, Python, TypeScript, Dart, Kotlin, GDScript, C#, C |
+| Mobile and web | Flutter, React, React Native, Next.js, Tailwind CSS |
+| Backend | Hono, FastAPI, Node.js |
+| Data | Cloudflare D1 and R2, SQLite, PostgreSQL |
+| Games | Godot, Unity |
+| Cloud and delivery | Cloudflare Workers, Pages and Durable Objects, Docker, GitHub Actions, Codemagic |
+| AI and developer tools | MCP, Tree-sitter |
 
 Everything else is at [norevo.io](https://norevo.io).
